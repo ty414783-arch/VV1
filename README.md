@@ -52,6 +52,14 @@ Every single meter of **NYAVADA** is built from custom C++ streaming & offline g
 
 ---
 
+## DOWNLOAD // PLAYABLE WIN64 BUILD
+
+- **Grab the playable `.exe` build (GitHub Releases):** [Download VV // NYAVADA Win64](https://github.com/ty414783-arch/VV/releases)
+- Extract everything into one folder and launch **`VV.exe`** (Windows 10/11 x64, DirectX 12).
+- This **`VV1`** repo holds **pure game source code & configs only** (`Source/`, `Config/`, `VV.uproject`).
+
+---
+
 > [!WARNING]
 > **RAW-ASS EARLY BUILD:** This shit is raw, experimental, and actively being hacked on. Expect rough edges, weird terrain seams, and physics chaos — **NYAVADA is going to keep getting polished, tuned, and expanded** until it's lethal.
 
