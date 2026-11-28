@@ -52,4 +52,9 @@ Every single meter of **NYAVADA** is built from custom C++ streaming & offline g
 
 ---
 
+> [!WARNING]
+> **RAW-ASS EARLY BUILD:** This shit is raw, experimental, and actively being hacked on. Expect rough edges, weird terrain seams, and physics chaos — **NYAVADA is going to keep getting polished, tuned, and expanded** until it's lethal.
+
+---
+
 **VV // NYAVADA** — *pure C++, real Nevada dirt, 300 km/h, zero signs, zero traffic, pitch-black nights. Drive till the road runs out.*
