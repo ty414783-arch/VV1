@@ -54,7 +54,7 @@ Every single meter of **NYAVADA** is built from custom C++ streaming & offline g
 
 ## DOWNLOAD // PLAYABLE WIN64 BUILD
 
-- **Grab the playable `.exe` build (GitHub Releases):** [Download VV // NYAVADA Win64](https://github.com/ty414783-arch/VV/releases)
+- **Grab the playable `.exe` build (GitHub Releases):** [Download VV // NYAVADA Win64](https://github.com/ty414783-arch/VV1/releases)
 - Download **all 4 `.zip` parts** (`Part1-Game.zip` + `Part2-Geo.zip` + `Part3-Geo.zip` + `Part4-Geo.zip`), extract all of them into the **same folder**, and launch **`VV.exe`** (Windows 10/11 x64, DirectX 12).
 - This **`VV1`** repo holds **pure game source code & configs only** (`Source/`, `Config/`, `VV.uproject`).
 
