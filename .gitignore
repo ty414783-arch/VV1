@@ -1,0 +1,13 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.vcxproj*
+*.pdb
+*.log
+*.tmp
+.vs/
+.vscode/
+.idea/
