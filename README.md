@@ -54,12 +54,8 @@ Every single meter of **NYAVADA** is built from custom C++ streaming & offline g
 
 ## DOWNLOAD // PLAYABLE WIN64 BUILD
 
+- **Download Installer:** [VV-Nyavada-V5-Setup.exe](https://vv.thegrapht.org/VV-Nyavada-V5-Setup.exe) *(Windows 10/11 x64, DirectX 12 — installs and launches automatically)*
 - **Download Page:** [https://vv.thegrapht.org/](https://vv.thegrapht.org/)
-- Direct links (download **all 4 parts**, extract into the **same folder**, and launch **`VV.exe`** — Windows 10/11 x64, DirectX 12):
-  - [Part 1 — Game & Engine (1.64 GB)](https://vv.thegrapht.org/VV-Nyavada-V5-Part1-Game.zip)
-  - [Part 2 — Nevada Geo Pack 1 (1.74 GB)](https://vv.thegrapht.org/VV-Nyavada-V5-Part2-Geo.zip)
-  - [Part 3 — Nevada Geo Pack 2 (1.73 GB)](https://vv.thegrapht.org/VV-Nyavada-V5-Part3-Geo.zip)
-  - [Part 4 — Nevada Geo Pack 3 (1.75 GB)](https://vv.thegrapht.org/VV-Nyavada-V5-Part4-Geo.zip)
 
 ---
 
